@@ -1,3 +1,4 @@
+
 local later = MiniDeps.later
 local treesitter = require('nvim-treesitter')
 
@@ -8,8 +9,6 @@ treesitter.setup {
 
 -- Install missing treesitter parsers on startup, will ignore if already installed
 treesitter.install({ 'lua', 'rust', 'go' })
-
-local filetypes = {}
 
 -- Enable highlighting in filetypes
 vim.api.nvim_create_autocmd('FileType', {

@@ -24,13 +24,13 @@ require("mason-lspconfig").setup({
 require('lazydev').setup()
 
 -- GO Enable SemanticTokens
--- vim.lsp.config('gopls', {
--- 	settings = {
--- 		gopls = {
--- 			semanticTokens = true,
--- 		},
--- 	}
--- })
+vim.lsp.config('gopls', {
+	settings = {
+		gopls = {
+			semanticTokens = true,
+		},
+	}
+})
 
 -- NOTE --
 -- Not all Language Servers are available in the Mason registry, as such, below is an example of how to configure lsp-config manually (in Nvim 0.11+)

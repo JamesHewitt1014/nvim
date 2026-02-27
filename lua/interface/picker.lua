@@ -24,13 +24,21 @@ MiniPick.setup({
 	}
 })
 
+-- SEARCH TOOLS
+DefaultFileTool = {tool='git'} --Default tool, can do everything
+FileFinderTool = {tool='fd'} --Optimal tool for file search, must be installed on system
+FileGrepTool = {tool='rg'} --Optimal tool for live grep, must be installed on system
+
+-----------
+-- PICKERS
+-----------
+
 -- Replace standard vim ui select with mini.pick
 vim.ui.select = MiniPick.ui_select
 
--- Pickers
-FindFile = function() MiniPick.builtin.files({tool='fd'}) end
+FindFile = function() MiniPick.builtin.files(DefaultFileTool) end
 
-GrepFiles = function() MiniPick.builtin.grep_live({tool='rg'}) end
+GrepFiles = function() MiniPick.builtin.grep_live(DefaultFileTool) end
 
 SearchHelp = function() MiniPick.builtin.help() end
 
@@ -58,6 +66,7 @@ end
 
 local SearchOptions = function() MiniExtra.pickers.options() end
 
+-- Example Picker
 function My_custom_picker()
   vim.ui.select({ "Option 1", "Option 2", "Option 3" }, {
     prompt = "Choose an option:",
