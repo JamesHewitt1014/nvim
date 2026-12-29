@@ -11,5 +11,3 @@ startscreen.setup({
 	},
 	footer = "The End. ?"
 })
-
--- TODO: Do I want sessions?

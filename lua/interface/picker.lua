@@ -44,6 +44,10 @@ SearchHelp = function() MiniPick.builtin.help() end
 
 RecentFiles = function() MiniExtra.pickers.oldfiles() end
 
+GoToDefinition = function()
+	MiniExtra.pickers.lsp({scope='definition'})
+end
+
 GoToDeclaration = function()
 	MiniExtra.pickers.lsp({scope='declaration'})
 end
@@ -64,13 +68,11 @@ ListSymbols = function()
 	MiniExtra.pickers.lsp({scope='document_symbol'})
 end
 
-local SearchOptions = function() MiniExtra.pickers.options() end
-
--- Example Picker
-function My_custom_picker()
-  vim.ui.select({ "Option 1", "Option 2", "Option 3" }, {
-    prompt = "Choose an option:",
-  }, function(choice)
-    print("You picked: " .. (choice or "nothing"))
-  end)
-end
+-- Example Custom Picker
+-- function My_custom_picker()
+--   vim.ui.select({ "Option 1", "Option 2", "Option 3" }, {
+--     prompt = "Choose an option:",
+--   }, function(choice)
+--     print("You picked: " .. (choice or "nothing"))
+--   end)
+-- end

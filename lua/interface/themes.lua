@@ -1,4 +1,4 @@
-local add_plugin, later = MiniDeps.add, MiniDeps.later
+local add_plugin = MiniDeps.add
 
 add_plugin({source = 'bluz71/vim-moonfly-colors'})
 add_plugin({source = 'catppuccin/nvim'})
@@ -42,7 +42,6 @@ require("themery").setup({
 		{
 			name = "catppuccin",
 			colorscheme = "catppuccin-macchiato"
-			-- or do I want mocha
 		},
 		{
 			name = "moonfly",

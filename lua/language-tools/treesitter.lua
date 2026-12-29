@@ -15,7 +15,3 @@ vim.api.nvim_create_autocmd('FileType', {
 	pattern = { 'rs', 'lua', 'go'}, -- Add file names here (i.e. rs, lua, go, etc)
 	callback = function() vim.treesitter.start() end,
 })
-
---TODO: Previous version of treesitter required 'later()' block, need to figure out if thats still beneficial
---TODO: Do I want to add keymaps for ':Inspect' and ':InspectTree'?
---TODO: Do I want TS folding?

@@ -22,7 +22,7 @@ require('interface.highlight')
 require('interface.picker')
 require('interface.startscreen')
 require('interface.keymap-hints')
---TODO: Setup keymap hints to load after all other plugins?
+require('mini.jump').setup()
 
 add_plugin({source = 'nvim-lualine/lualine.nvim'})
 require('interface.statusline')
@@ -54,17 +54,21 @@ add_plugin({
 })
 require('language-tools.treesitter')
 
-add_plugin({
-	source = 'rcarriga/nvim-dap-ui',
-	depends = {
-		'mfussenegger/nvim-dap',
-		--'jay-babu/mason-nvim-dap.nvim', --I can't get this to work
-		'nvim-neotest/nvim-nio',
-		'leoluz/nvim-dap-go',
-	}
-})
-require('language-tools.debugger')
+-- add_plugin({
+-- 	source = 'rcarriga/nvim-dap-ui',
+-- 	depends = {
+-- 		'mfussenegger/nvim-dap',
+-- 		--'jay-babu/mason-nvim-dap.nvim', --I can't get this to work
+-- 		'nvim-neotest/nvim-nio',
+-- 		'leoluz/nvim-dap-go',
+-- 	}
+-- })
+-- require('language-tools.debugger')
+
+add_plugin({source = 'folke/sidekick.nvim'})
+require('language-tools.sidekick')
 
 -- THEMES
 add_plugin({source = 'zaldih/themery.nvim'})
 require('interface.themes')
+
