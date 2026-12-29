@@ -66,12 +66,6 @@ map({ 'n', 'x' }, '<leader>lp', SelectAiPrompt, { desc = '󰚩 Prompt' })
 --- Theme Selector
 map('n', '<leader>T', ':Themery<Enter>', { desc = " Change Theme" })
 
---- Clipboard
-vim.keymap.set('n', 'd', '"dd')   -- Deletes go into register 'd' instead of system clipboard
-vim.keymap.set('v', 'd', '"dd')   -- Deletes go into register 'd' instead of system clipboard
-vim.keymap.set('n', 'c', '"cc')   -- Deletes go into register 'c' instead of system clipboard
-vim.keymap.set('v', 'c', '"cc')   -- Deletes go into register 'c' instead of system clipboard
-
 -- Enable ctrl-backspace in insert mode
 map('i', '<C-BS>', '<C-w>') -- Ctrl-BS to delete a word (Ctrl-w in insert deletes a word)
 map('i', '<C-H>', '<C-w>')  -- Some terminals map BS to Ctrl-H
@@ -86,6 +80,8 @@ unbind('n', 'grn')
 unbind('n', 'gri')
 unbind('n', 'grt')
 unbind('n', 'grx')
+unbind('n', '<C-w>d')
+unbind('n', '<C-w><C-d>')
 
 -- matchit loads after init.lua, so unbind g% on VimEnter
 vim.api.nvim_create_autocmd('VimEnter', {

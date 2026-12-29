@@ -5,12 +5,12 @@
 
 **Dependencies**
 
-* `git` — required for installing `mini.nvim`/plugins and as the default picker backend
+* `git` — required for installing `mini.nvim` & plugins
 * `ripgrep` (`rg`) — optional (improves search; defaults to `git` without it)
 * `fd` — optional (improves fuzzy file searching; defaults to `git` without it)
 * `npm`, `cargo`, or `pip` — may be required by Mason to install various language tools
 * Nerd Font — recommended for icons (bundled fonts are available in `fonts/`)
-* AI CLIs (`claude`, `agy`, `codex`, `muse`) — optional, used by `sidekick.nvim`
+* AI CLIs (`claude`, `agy`, `codex`, `muse`, etc) — optional, used by `sidekick.nvim`
 
 **Plugins**
 

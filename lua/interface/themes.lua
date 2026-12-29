@@ -48,10 +48,6 @@ require("themery").setup({
 			colorscheme = "moonfly"
 		},
 		{
-			name = "kanagawa dragon",
-			colorscheme = "kanagawa-dragon"
-		},
-		{
 			name = "kanagawa wave",
 			colorscheme = "kanagawa-wave"
 		},

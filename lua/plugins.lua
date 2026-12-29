@@ -1,9 +1,10 @@
 -- Install plugins using Neovim's built-in vim.pack (v0.12+)
 vim.pack.add {
+	-- Interface
   'https://github.com/echasnovski/mini.nvim',
   'https://github.com/nvim-lualine/lualine.nvim',
 
-  -- Language Tools
+  -- Tools
   'https://github.com/mason-org/mason.nvim',
   'https://github.com/neovim/nvim-lspconfig',
   'https://github.com/folke/lazydev.nvim',
@@ -15,7 +16,7 @@ vim.pack.add {
   'https://github.com/zaldih/themery.nvim',
 }
 
--- User Interface setup
+-- Interface setup
 require 'interface.icons'
 require 'interface.animations'
 require 'interface.file-explorer'
@@ -27,7 +28,7 @@ require 'interface.statusline'
 require 'interface.bookmarks'
 require('mini.jump').setup()
 
--- Language Tools setup
+-- Tools setup
 require 'language-tools.ls-manager'
 require 'language-tools.autocomplete'
 require 'language-tools.sidekick'

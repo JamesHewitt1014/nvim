@@ -52,7 +52,7 @@ vim.opt.undofile = true -- Save undo history when document / nvim is closed
 -------------------------------------------
 -- :checkhealth or :h clipboard to check if NVIM has clipboard access
 
-vim.opt.clipboard = 'unnamedplus' -- Sets neovim to use system clipboard
+vim.opt.clipboard = 'unnamedplus' -- Sets unnamed register (default) to use system clipboard ("+)
 
 vim.api.nvim_create_autocmd('TextYankPost', {
   desc = 'Highlight when yanking text',
@@ -62,3 +62,12 @@ vim.api.nvim_create_autocmd('TextYankPost', {
   end,
 })
 
+-- clipboard is reset each session
+vim.opt.shada = "!,'50,<0,s10,h,r/tmp/,r/private/"
+-- Explanation:
+-- !     - save global variables (plugins may use this)
+-- '50   - save marks for the last 50 files edited
+-- <0		 - save 0 lines per register (reset registers each session)
+-- s10   - skip items larger than 10KB (keeps startup fast)
+-- h     - don't bring back search previous search highlight on startup
+-- r/... - r/tmp & r/private are folders for temp files, forgot marks to those files
