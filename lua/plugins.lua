@@ -11,7 +11,6 @@ vim.pack.add {
   'https://github.com/folke/lazydev.nvim',
   'https://github.com/mason-org/mason-lspconfig.nvim',
   'https://github.com/saghen/blink.cmp',
-  { src = 'https://github.com/nvim-treesitter/nvim-treesitter', version = 'main' },
   'https://github.com/folke/sidekick.nvim',
 
   -- Themes
@@ -33,7 +32,6 @@ require('mini.jump').setup()
 -- Language Tools setup
 require 'language-tools.ls-manager'
 require 'language-tools.autocomplete'
-require 'language-tools.treesitter'
 require 'language-tools.sidekick'
 
 -- THEMES

@@ -35,8 +35,10 @@ vim.lsp.config('gopls', {
 	}
 })
 
--- NOTE --
--- Not all Language Servers are available in the Mason registry, as such, below is an example of how to configure lsp-config manually (in Nvim 0.11+)
+-- NOTE:
+-- Not all Language Servers are available in the Mason registry
+-- below is an example of how to configure lsp-config manually (in Nvim 0.11+)
+
 -- vim.lsp.config('<LSP_NAME>', {
 -- 	settings = {
 -- 		['<LSP_NAME>'] = {},
