@@ -1,14 +1,19 @@
--- NOTE: Most languages provide a LSP as part of their SDK / Tooling
+-- NOTE: 
+-- Most languages provide a LSP as part of their SDK / Tooling
 -- nvim-lspconfig provides default configurations between various LSPs and the Nvim LSP Client
--- Mason is a language tools package manager (i.e. installs LSPs)
--- Mason-lspconfig connects nvim-lspconfig with Mason - allowing Mason to both install and enable/setup an LSP in nvim 
 
+-- Mason is a language tools package manager (installs LSPs)
 require("mason").setup({
 	registries = {
 		"github:mason-org/mason-registry", --Standard mason registry
 		"github:Crashdummyy/mason-registry" -- Contains C# Roslyn & Razor rzls
 	}
 })
+
+-- Language server support for neovim config and plugin development
+require('lazydev').setup()
+
+-- Mason-lspconfig connects nvim-lspconfig with Mason - allowing Mason to both install and enable/setup an LSP in nvim 
 require("mason-lspconfig").setup({
 	automatic_setup = true,
 	ensure_installed = {
@@ -20,8 +25,6 @@ require("mason-lspconfig").setup({
 	},
 })
 
--- Language server support for neovim config and plugin development
-require('lazydev').setup()
 
 -- GO Enable SemanticTokens
 vim.lsp.config('gopls', {

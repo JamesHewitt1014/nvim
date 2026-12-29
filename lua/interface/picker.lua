@@ -26,8 +26,8 @@ MiniPick.setup({
 
 -- SEARCH TOOLS
 DefaultFileTool = {tool='git'} --Default tool, can do everything
-FileFinderTool = {tool='fd'} --Optimal tool for file search, must be installed on system
-FileGrepTool = {tool='rg'} --Optimal tool for live grep, must be installed on system
+FileFinderTool = {tool='fd'}   --Optimal tool for file search, must be installed on system
+FileGrepTool = {tool='rg'}     --Optimal tool for live grep, must be installed on system
 
 -----------
 -- PICKERS

@@ -1,13 +1,13 @@
-local add_plugin = MiniDeps.add
-
-add_plugin({source = 'bluz71/vim-moonfly-colors'})
-add_plugin({source = 'catppuccin/nvim'})
-add_plugin({source = 'rebelot/kanagawa.nvim'})
-add_plugin({source = 'EdenEast/nightfox.nvim'})
-add_plugin({source = 'folke/tokyonight.nvim'})
-add_plugin({source = 'xero/miasma.nvim'})
-add_plugin({source = 'ribru17/bamboo.nvim'})
-add_plugin({source = 'sainnhe/gruvbox-material'})
+vim.pack.add {
+  'https://github.com/bluz71/vim-moonfly-colors',
+  'https://github.com/catppuccin/nvim',
+  'https://github.com/rebelot/kanagawa.nvim',
+  'https://github.com/EdenEast/nightfox.nvim',
+  'https://github.com/folke/tokyonight.nvim',
+  'https://github.com/xero/miasma.nvim',
+  'https://github.com/ribru17/bamboo.nvim',
+  'https://github.com/sainnhe/gruvbox-material',
+}
 
 require("themery").setup({
 	themes = {
@@ -59,6 +59,6 @@ require("themery").setup({
 	makePersistent = true
 })
 
-local themery = require("themery")
+require("themery")
 
 

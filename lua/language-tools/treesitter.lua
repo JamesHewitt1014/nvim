@@ -1,5 +1,3 @@
-
-local later = MiniDeps.later
 local treesitter = require('nvim-treesitter')
 
 treesitter.setup {

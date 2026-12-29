@@ -1,6 +1,6 @@
 **Install**
 
-1. Install neovim (version v0.11+)
+1. Install neovim (version v0.12+)
 2. `git clone https://github.com/JamesHewitt1014/nvim.git ~/.config/nvim`
 
 **Dependencies**
@@ -15,9 +15,9 @@
 
 **Plugins**
 
-Managed with `mini.deps` (auto-bootstrapped on first launch):
+Managed with Neovim's built-in `vim.pack`:
 
-* **UI & Navigation**: `mini.nvim` (`mini.files`, `mini.pick`, `mini.extra`, `mini.icons`, `mini.jump`, `mini.pairs`, etc.), `lualine.nvim`, `harpoon` (v2), `themery.nvim`
+* **UI & Navigation**: `mini.nvim` (`mini.files`, `mini.pick`, `mini.jump`, `mini.pairs`, `mini.hipatterns`, `mini.starter`, etc), `lualine.nvim`, `harpoon` (v2), `themery.nvim`
 * **Language Tools**: `mason.nvim`, `mason-lspconfig.nvim`, `nvim-lspconfig`, `lazydev.nvim`, `blink.cmp`, `nvim-treesitter` (`main`)
 * **AI**: `sidekick.nvim`
 

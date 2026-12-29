@@ -18,12 +18,15 @@ vim.diagnostic.config({
 			[vim.diagnostic.severity.INFO] = 'DiagnosticInfo',
 			[vim.diagnostic.severity.HINT] = 'DiagnosticHint',
 		},
-		--TODO: Try virtual text highlighting on error? instead of squiggle
-		--QUESTION: How do themes influence highlights - see highlight picker
+		--TODO: 
+		-- Try virtual text highlighting on error? instead of squiggle
 		-- I don't always like that the hint/info blurs the line...
+		-- QUESTION: How do themes influence highlights - see highlight picker
 	},
 	underline = true,
-	float = {                 -- Configuration for the diagnostic floating window
+
+	-- Configuration for the diagnostic floating window
+	float = {
 		focusable = false,
 		border = "rounded",
 		source = false,
@@ -36,7 +39,8 @@ vim.diagnostic.config({
 OpenFloatingDiagnostic = function()
 	vim.diagnostic.open_float(0, {scope = "line"})
 end
---TODO: I Want to play around with this more... see what I can do...
+--TODO: 
+-- I Want to play around with this more... see what I can do...
 -- See https://www.youtube.com/watch?v=5PIiKDES_wc
 -- Also see snacks.layout
 
