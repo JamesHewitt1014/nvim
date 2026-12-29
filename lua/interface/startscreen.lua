@@ -9,5 +9,5 @@ startscreen.setup({
 			{name = "Language Servers", action = ":Mason", section = ""},
 			{name = "Quit Neovim", action = ":q", section = ""},
 	},
-	footer = "The End. ?"
+	footer = "The End."
 })

@@ -18,10 +18,6 @@ vim.diagnostic.config({
 			[vim.diagnostic.severity.INFO]  = 'DiagnosticInfo',
 			[vim.diagnostic.severity.HINT]  = 'DiagnosticHint',
 		},
-		--TODO:
-		-- Try virtual text highlighting on error? instead of squiggle
-		-- I don't always like that the hint/info blurs the line...
-		-- QUESTION: How do themes influence highlights - see highlight picker
 	},
 	underline = true,
 

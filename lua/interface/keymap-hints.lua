@@ -9,7 +9,7 @@ local goto_clues = {
 	hint('n', 'gu', "Make text lowercase"),
 	hint('n', 'gU', "Make text uppercase"),
 	hint('n', 'gv', "Reselect last selection"),
-	hint('n', 'gf', "Goto file under cursor"),
+	hint('n', 'gf', "Go to file under cursor"),
 	hint('n', 'gx', "Open URL or file (external)"),
 }
 

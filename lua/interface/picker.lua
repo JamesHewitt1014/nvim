@@ -14,7 +14,7 @@ MiniPick.setup({
 		refine = '<C-Space>',
 		delete_left = '<C-BS>',
 
-		--Disable
+		-- Disable these bindings
 		choose_in_split = '', -- Horizontal split
 		choose_in_tabpage = '',
 		choose_marked = '',
@@ -43,6 +43,8 @@ GrepFiles = function() MiniPick.builtin.grep_live(DefaultFileTool) end
 SearchHelp = function() MiniPick.builtin.help() end
 
 RecentFiles = function() MiniExtra.pickers.oldfiles() end
+
+ListBuffers = function() MiniPick.builtin.buffers() end
 
 GoToDefinition = function()
 	MiniExtra.pickers.lsp({scope='definition'})

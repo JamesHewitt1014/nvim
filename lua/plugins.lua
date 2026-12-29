@@ -2,8 +2,6 @@
 vim.pack.add {
   'https://github.com/echasnovski/mini.nvim',
   'https://github.com/nvim-lualine/lualine.nvim',
-  'https://github.com/nvim-lua/plenary.nvim',
-  { src = 'https://github.com/ThePrimeagen/harpoon', version = 'harpoon2' },
 
   -- Language Tools
   'https://github.com/mason-org/mason.nvim',
@@ -34,6 +32,6 @@ require 'language-tools.ls-manager'
 require 'language-tools.autocomplete'
 require 'language-tools.sidekick'
 
--- THEMES
+-- Themes (call last)
 require 'interface.themes'
 

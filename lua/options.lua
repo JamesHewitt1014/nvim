@@ -37,6 +37,11 @@ vim.opt.inccommand = 'split' -- preview :(s)ubstitute (search and replace) live 
 vim.keymap.set('n', '<ESC>', '<cmd>nohlsearch<CR>')
 
 -------------------------------------------
+-- Diagnostics
+-------------------------------------------
+require('language-tools.diagnostics')
+
+-------------------------------------------
 -- File History 
 -------------------------------------------
 
@@ -57,7 +62,3 @@ vim.api.nvim_create_autocmd('TextYankPost', {
   end,
 })
 
--------------------------------------------
--- Diagnostics
-----------------------------------
-require('language-tools.diagnostics')

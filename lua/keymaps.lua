@@ -16,9 +16,9 @@ map("n", "<leader>h", SearchHelp, { desc = "󰘥 Nvim help" })
 -- File Bookmarks
 map('n', '<leader>m', MarkFile, { desc = " Bookmark File" })
 map('n', '<leader><leader>', ListFileMarks, { desc = "Open Bookmarks List" })
-map('n', 'g1', GotoMark1, { desc = "Goto Bookmark 1" })
-map('n', 'g2', GotoMark2, { desc = "Goto Bookmark 2" })
-map('n', 'g3', GotoMark3, { desc = "Goto Bookmark 3" })
+map('n', 'g1', GoToBookmark(1), { desc = "Go to Bookmark 1" })
+map('n', 'g2', GoToBookmark(2), { desc = "Go to Bookmark 2" })
+map('n', 'g3', GoToBookmark(3), { desc = "Go to Bookmark 3" })
 
 -- Window Management
 map('n', '<C-h>', '<C-w><C-h>', { desc = 'Move focus to the left window' })
@@ -29,6 +29,7 @@ map('n', '<leader>wh', ':new<Enter>', { desc = 'New Horizontal Window' })
 map('n', '<leader>wv', ':vertical:new<Enter>', { desc = 'New Vertical Window' })
 map('n', '<leader>wn', ':bnext<Enter>', { desc = 'Move to next buffer' })
 map('n', '<leader>wp', ':bprev<Enter>', { desc = 'Move to previous buffer' })
+map("n", "<leader>wb", ListBuffers, { desc = "List open buffers" })
 
 ----------------------------------
 -- TOOLS
@@ -47,22 +48,16 @@ map('n', '<leader>lr', vim.lsp.buf.rename, { desc = " Rename" })
 map('n', '<leader>la', vim.lsp.buf.code_action, { desc = " List Code Actions" })
 map('n', '<leader>lf', vim.lsp.buf.format, { desc = "󰉼 Format Code" })
 map("n", "<leader>ls", ListSymbols, { desc = "󰊕 List Document Symbols" })
-map('n', 'gd', vim.lsp.buf.definition, { desc = "Goto Definitions" })
-map('n', 'gD', GoToDeclaration, { desc = "Goto Declaration" })
-map('n', 'gr', GoToReferences, { desc = "Goto References" })
-map('n', 'gI', GoToImplementation, { desc = "Goto Implementations" })
-map('n', 'gT', GoToTypeDefinition, { desc = "Goto Type Definition" })
+map('n', 'gd', vim.lsp.buf.definition, { desc = "Go to Definitions" })
+map('n', 'gD', GoToDeclaration, { desc = "Go to Declaration" })
+map('n', 'gr', GoToReferences, { desc = "Go to References" })
+map('n', 'gI', GoToImplementation, { desc = "Go to Implementations" })
+map('n', 'gT', GoToTypeDefinition, { desc = "Go to Type Definition" })
 
 -- AI CLI
-map('n', '<leader>a',
-	function()
-		require('sidekick.cli').toggle({
-			filter = { installed = true }
-		})
-	end, { desc = '󱙺 Toggle AI CLI' })
-
-map({ 'x' }, '<leader>a', function() require('sidekick.cli').send({ msg = '{this}' }) end, { desc = '󱙺 Send selection to AI' })
-map({ 'n', 'x' }, '<leader>lp', function() require('sidekick.cli').prompt() end, { desc = '󰚩 Prompt' })
+map('n', '<leader>a', ToggleAiCli, { desc = '󱙺 Toggle AI CLI' })
+map('x', '<leader>a', SendSelectionToAi, { desc = '󱙺 Send selection to AI' })
+map({ 'n', 'x' }, '<leader>lp', SelectAiPrompt, { desc = '󰚩 Prompt' })
 
 ----------------------------------
 -- MISC
